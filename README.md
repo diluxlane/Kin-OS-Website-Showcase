@@ -19,4 +19,4 @@ The source code is private.
 ![Mobile](preview-mobile.jpg)
 
 ## Credit
-Adapted by Zyberlane. Inspired by Gireesh Kumar Reddy. KIN OS is a fictional product and an independent portfolio concept, not a real brand or client commission.
+Adapted by Zyberlane. Inspired by Gireesh Kumar Reddy. KIN OS is a fictional product and an independent portfolio project, not a real brand or client commission.
